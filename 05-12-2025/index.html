@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="header-icon.jpg">
+  <title>GrowTech</title>
+  <style>
+
+.image-slider img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 1.5s ease;
+}
+.img1 {
+  opacity: 1;
+  animation: fade1 6s infinite;
+}
+.im2 {
+  opacity: 0;
+  animation: fade2 6s infinite;
+}
+@keyframes fade1 {
+  0% { opacity: 1; }
+  45% { opacity: 1; }
+  55% { opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes fade2 {
+  0% { opacity: 0; }
+  45% { opacity: 0; }
+  55% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+    .im2{
+        position: absolute;
+        top: -800px;
+    }
+    h2{
+        position: absolute;
+        top: 150px;
+        color: darkblue;
+        left: 20px;
+    }
+    .info{
+        height: 400px;
+        width: 450px;
+     background-color: whitesmoke;
+     position: absolute;
+        left: 1050px;
+        top: 90px;
+    }
+    h1{
+        position: absolute;
+        left: 20px;
+        font-weight: bold;
+    }
+    .highlight{ 
+      font-style: bold;
+        font-weight: bolder;
+        scale: 1.25;
+        color: darkgreen;
+    }
+    .footer-down{
+      position: relative;
+      top: 600px;
+      height: 20px;
+      background-color: white;
+    }
+    .current{
+        background-color: darkgreen;
+        color: white;
+    }
+
+  </style>
+</head>
+<body>
+    <nav>
+    <ul class="ul">
+        <img class="header-logo" src="drf-logo-anim.gif" alt="" class="img1">
+        <li><a class="current" href="index.html">Home</a></li>
+        <li><a href="about-page.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<br><br><br>
+<div class="image-slider">
+       <img  class="img1" src="slider1.jpg" alt="">
+        <img class="im2 img2" src="slider7.jpg" alt="">
+</div>
+<div class="info">
+   <h1 class="animate__animated animate__bounceInRight">GrowTech<span> <br> Learn, Build & Get Placed  </span> </h1>
+     <h2 class="animate__animated animate__bounceInRight">
+          GrowTech helps learners build strong technical skills through
+          industry-ready training, hands-on projects, and dedicated placement
+          support in collaboration with <br><span class="highlight"> Dr. Reddy's Foundation.</span>
+     </h2>
+</div>
+</body>
+    <footer class="site-footer">
+   
+      <div class="container footer-inner footer-down">
+        <span>© 2025 GrowTech. All rights reserved by Rafeeq.</span>
+      </div>
+    </footer>
+</html>

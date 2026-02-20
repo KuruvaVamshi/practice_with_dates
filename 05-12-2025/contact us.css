@@ -1,0 +1,37 @@
+    body{
+            background-color: #FFF2C6;
+        }
+        .map{
+            position: relative;
+            top: 180px;
+            left: 150px;
+            border: 1px solid red;
+            max-width: fit-content;
+        }
+        .details{
+            background-color: #AAC4F5;
+            border-radius: 55px;
+            position: absolute;
+            left: 700px;
+            bottom: 175px;
+            padding: 40px;
+            height:250px;
+            width: 600px;
+        }
+        .address{
+            align-content: center;} 
+            .P{
+                font-size: 22px;
+            text-align: justify;
+            .h3{
+                font-size: 20px;
+            }
+
+        }
+        .foot{
+            height: 50px;
+            position: fixed;
+            
+            background-color: aliceblue;
+        }
+    

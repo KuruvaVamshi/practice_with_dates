@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="header-icon.jpg">
+  <title>GrowTech</title>
+  <style>
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
+}
+.services-hero {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px 0;
+}
+.services-hero h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+.services-hero p {
+  font-size: 16px;
+  color: #444;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.card p {
+  line-height: 1.5;
+  color: #444;
+  font-size: 14px;
+}
+.card:hover {
+  border-color: #555;
+  transform: translateY(-6px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+  .footer-down{
+      position: relative;
+      top: 200px;
+    }
+        .current{
+        background-color: darkgreen;
+        color: white;
+    }
+
+  </style>
+</head>
+<body>
+    <nav>
+    <ul class="ul">
+        <img class="header-logo" src="drf-logo-anim.gif" alt="" class="img1">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-page.html">About Us</a></li>
+        <li><a class="current" href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav><br><br><br>
+     <main class="container">
+    <section class="services-hero reveal">
+      <h1>Our Services</h1>
+      <h2>From training to placements, we support you throughout your journey.</h2>
+    </section>
+    <section class="section reveal">
+      <div class="card-grid">
+        <div class="card">
+          <h3>Technical Training</h3>
+          <p>
+            Structured modules in MERN full stack, basic programming, and data
+            science with hands-on practice.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Career Guidance</h3>
+          <p>
+            One-on-one mentoring, resume reviews, and personalized career plans
+            to guide your next steps.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Mock Interviews</h3>
+          <p>
+            Regular mock interviews to build confidence and prepare you for real
+            company interviews.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Placement Support</h3>
+          <p>
+            Coordination with hiring partners, job openings, and interview
+            scheduling to help you get placed.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+    <footer class="site-footer footer-down">
+      <div class="container footer-inner">
+        <span>© 2025 GrowTech. All rights reserved by Rafeeq.</span>
+      </div>
+    </footer>
+</html>

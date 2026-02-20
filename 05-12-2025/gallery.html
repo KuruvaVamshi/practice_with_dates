@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="header-icon.jpg">
+    <title>GrowTech</title>
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <style>
+      
+      h1 {
+        text-align: center;
+        margin: 20px 0 10px;
+        font-family: cursive;
+        font-weight: bolder;
+      }
+
+      .gallery-section {
+        max-width: 1100px;
+        margin: 0 auto 40px;
+        padding: 0 10px;
+      }
+
+      .imgs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: space-evenly;
+      }
+
+      .imgg {
+        height: 230px;
+        width: 230px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .imgg:hover {
+        transform: scale(1.5);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      }
+          .current{
+        background-color: darkgreen;
+        color: white;
+    }
+
+    </style>
+</head>
+<body>
+    <nav>
+      <ul class="ul">
+          <img class="header-logo" src="drf-logo-anim.gif" alt="">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about-page.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a class="current" href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav><br><br><br>
+    <section class="gallery-section ">
+      <h1 class="animate__animated animate__fadeInBottomLeft">Inside GrowTech </h1>
+      <div class="imgs ">
+          <img class="imgg" src="470597188_1106706207627676_9079443140306617744_n.jpg" alt="">
+          <img class="imgg" src="img1.avif" alt="">
+          <img class="imgg" src="img2.jpg" alt="">
+          <img class="imgg" src="slider1.jpg" alt="">
+          <img class="imgg" src="slider7.jpg" alt="">
+          <img class="imgg" src="slider8.jpg" alt="">
+          <img class="imgg" src="ss2.jpg" alt="">
+          <img class="imgg" src="ss3.jpg" alt="">
+          <img class="imgg" src="ss4.jpg" alt="">
+          <img class="imgg" src="ss5.jpg" alt="">
+          <img class="imgg" src="ss6.jpg" alt="">
+          <img class="imgg" src="ss7.jpg" alt="">
+
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h1  class="animate__animated animate__fadeInBottomRight">Our Placements</h1>
+      <div class="imgs">
+          <img class="imgg" src="placement1.jpg" alt="">
+          <img class="imgg" src="placement2.jpg" alt="">
+          <img class="imgg" src="placement3.jpg" alt="">
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2025 GrowTech. All rights reserved by Rafeeq.</span>
+      </div>
+    </footer>
+</body>
+</html>

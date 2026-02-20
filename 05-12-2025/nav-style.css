@@ -1,0 +1,15 @@
+  nav{
+        background: green;
+        padding: 5px ;
+        position: absolute;
+        left: 800px;
+        width: 600px;
+        z-index: 1;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+        gap: 40px;
+        text-decoration: none;
+    }

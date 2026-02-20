@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <link href="navbar.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <style>
+
+
+        .map {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .map iframe {
+            width: 90%;
+            max-width: 700px;
+            height: 350px;
+            border: none;
+            border-radius: 10px;
+            position: relative;
+            top: 120px;
+        }
+
+  
+        .details {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            position: relative;
+            top: 150px;
+        }
+
+        .details h1, 
+        .details h3 {
+            margin-bottom: 10px;
+            color: black;
+        }
+
+        .P {
+            max-width: 400px;
+            line-height: 1.5;
+        }
+
+        .details div h3 {
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .details {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .P {
+                margin: auto;
+            }
+        }
+
+        footer {
+            background: #aac4aa;
+            color: black;
+            padding: 40px 20px 10px;
+            margin-top: 50px;
+            position: relative;
+            top: 120px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .container h3 {
+            margin-bottom: 10px;
+            color: black;
+        }
+        li{
+            list-style: none;
+            text-decoration: none;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+            .current{
+        background-color: darkgreen;
+        color: white;
+    }
+
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="nav"> <a href="index.html"> <img class="logo" src="Untitled design (1).png" alt=""> </a>
+        <div class="bar">
+        <ul class="menu">
+            <li class="item"><a href="index.html" class="link">Home</a></li>
+            <li class="item"><a href="about us.html" class="link">About us</a></li>
+            <li class="item"><a href="Services.html" class="link">Services</a></li>
+            <li class="item"><a href="Book Now.html" class="link">Book Now</a></li>
+            <li class="item"><a href="contact us.html" class="link">Contact us</a></li></ul>
+        </div>
+    </nav>
+
+    <div class="map">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3816.2223560776024!2d82.22640817500017!3d16.963609483853112!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a38280e384fd691%3A0x63af5bb2c2e40e1f!2sS%20r%20mobiles!5e0!3m2!1sen!2sin!4v1765064687031!5m2!1sen!2sin"
+            width="400" height="400" style="border:0;" loading="lazy" allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="details">
+        <div class="Address">
+            <h1>Address:</h1>
+            <p class="P">
+                D.no:10-6-43/1 Subbaih Hotel Road Opp: Dhanalakshmi Bank  
+                Ramaraopeta Kakinada - 533003, Andhra Pradesh.
+            </p>
+        </div>
+
+        <div>
+            <h3>
+                PHONE: 9966699053 <br><br>
+                EMAIL: service@srmobiles.com
+            </h3>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="foot_container">
+                <h3>Contact us</h3>
+                <p>Phone: 9966699053</p>
+                <p>Email: Info@srmobiles.com</p>
+                <p>Address: Ramaraopeta, Kakinada</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="list">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a class="current" href="about us.html">About us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="Book Now.html">Book Now</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <p class="p1">2025 &copy; All rights reserved SR Mobiles</p>
+            <p class="p2">Crafted and created with love by Rio</p>
+        </div>
+    </footer>
+
+</body>
+</html>
